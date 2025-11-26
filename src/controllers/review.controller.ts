@@ -1,6 +1,6 @@
 import { NextFunction, Request, Response } from "express";
 import { AppDataSource } from "../config/database";
-import { AppError } from "../middlewares/error.middleware";
+import { AppError } from "../middlewares/errorHandler";
 import Review from "../models/review.model";
 import Place from "../models/place.model";
 

@@ -3,6 +3,7 @@ import { Place } from "../models/place.model";
 import dotenv from "dotenv";
 import { Review } from "../models/review.model";
 import "reflect-metadata";
+import User from "../models/user.model";
 
 dotenv.config();
 
@@ -15,7 +16,7 @@ export const AppDataSource = new DataSource({
   database: process.env.DB_NAME,
   synchronize: process.env.NODE_ENV === "development",
   logging: process.env.NODE_ENV === "development",
-  entities: [Place, Review],
+  entities: [Place, Review, User],
   subscribers: [],
   migrations: [],
 });

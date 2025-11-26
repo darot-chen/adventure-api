@@ -2,10 +2,12 @@ import "reflect-metadata";
 import express from "express";
 import dotevn from "dotenv";
 import helmet from "helmet";
-import { errorHandler } from "./middlewares/error.middleware";
+import { errorHandler } from "./middlewares/errorHandler";
 import { AppDataSource } from "./config/database";
 import placeRouter from "./routes/place.route";
 import reviewRouter from "./routes/review.route";
+import authRouter from "./routes/auth.route";
+import userRoute from "./routes/user.route";
 
 dotevn.config();
 
@@ -18,6 +20,8 @@ app.use(express.json());
 // Routes
 app.use("/api/v1/places", placeRouter);
 app.use("/api/v1/reviews", reviewRouter);
+app.use("/api/v1/auth", authRouter);
+app.use("/api/v1/user", userRoute);
 
 // Error handling
 app.use(errorHandler);
