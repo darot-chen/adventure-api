@@ -6,7 +6,7 @@ import {
   getReview,
   getReviews,
   updateReview,
-} from "../controllers/reviewController";
+} from "../controllers/review.controller";
 
 const router = Router();
 

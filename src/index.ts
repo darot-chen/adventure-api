@@ -2,10 +2,10 @@ import "reflect-metadata";
 import express from "express";
 import dotevn from "dotenv";
 import helmet from "helmet";
-import { errorHandler } from "./middlewares/errorHandler";
+import { errorHandler } from "./middlewares/error.middleware";
 import { AppDataSource } from "./config/database";
-import placeRouter from "./routes/placeRoute";
-import reviewRouter from "./routes/reviewRoute";
+import placeRouter from "./routes/place.route";
+import reviewRouter from "./routes/review.route";
 
 dotevn.config();
 

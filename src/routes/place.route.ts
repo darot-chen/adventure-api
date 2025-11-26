@@ -6,7 +6,7 @@ import {
   getPlace,
   getPlaces,
   updatePlace,
-} from "../controllers/placeController";
+} from "../controllers/place.controller";
 
 const router = Router();
 

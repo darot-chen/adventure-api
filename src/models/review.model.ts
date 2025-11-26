@@ -7,14 +7,14 @@ import {
   PrimaryGeneratedColumn,
 } from "typeorm";
 
-import { Place } from "./Place";
+import { Place } from "./place.model";
 
 @Entity()
 export class Review {
   @PrimaryGeneratedColumn()
   id!: number;
 
-  @Column({nullable: true, type: "int" })
+  @Column({ nullable: true, type: "int" })
   place_id!: number;
 
   @Column()

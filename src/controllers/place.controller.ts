@@ -1,7 +1,7 @@
 import { NextFunction, Request, Response } from "express";
 import { AppDataSource } from "../config/database";
-import { Place } from "../models/Place";
-import { AppError } from "../middlewares/errorHandler";
+import { Place } from "../models/place.model";
+import { AppError } from "../middlewares/error.middleware";
 
 const placeRepository = AppDataSource.getRepository(Place);
 

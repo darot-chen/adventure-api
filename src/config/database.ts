@@ -1,7 +1,7 @@
 import { DataSource } from "typeorm";
-import { Place } from "../models/Place";
+import { Place } from "../models/place.model";
 import dotenv from "dotenv";
-import { Review } from "../models/Review";
+import { Review } from "../models/review.model";
 import "reflect-metadata";
 
 dotenv.config();

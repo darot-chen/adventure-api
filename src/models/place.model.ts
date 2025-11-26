@@ -6,7 +6,7 @@ import {
   PrimaryGeneratedColumn,
   UpdateDateColumn,
 } from "typeorm";
-import { Review } from "./Review";
+import { Review } from "./review.model";
 
 @Entity()
 export class Place {
